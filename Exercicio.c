@@ -68,3 +68,30 @@ double x, y, resultado;
     printf ("Resultado: %.2lf\n", resultado);
     return 0;
 
+
+int main()
+{
+    /*int n;
+    printf ("Informe um numero inteiro:\n");
+    scanf ("%d", &n);
+    if (n > 0){
+            printf ("O numero eh positivo!");
+    }
+    if (n <= 0){
+            printf ("O numero eh nao-positivo!");
+    }
+    return 0;*/
+
+   /*t n;
+      printf ("Digite um numero e direi se é par ou impar:");
+      scanf ("%d", &n);
+      n = n % 2;
+      if (n == 0){
+            printf ("É par");
+
+      }
+      if (n != 0) {
+        printf ("É impar");
+      }
+return 0;*/
+

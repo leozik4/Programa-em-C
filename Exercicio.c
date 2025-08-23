@@ -88,7 +88,6 @@ int main()
       n = n % 2;
       if (n == 0){
             printf ("É par");
-
       }
       if (n != 0) {
         printf ("É impar");
@@ -108,5 +107,14 @@ else{
 }
 return 0;
 
+setlocale (LC_ALL, "pt_br");
+int n1, n2, soma;
+printf ("Informe o primeiro numero:");
+scanf ("%d", &n1);
+printf ("Informe o segundo numero:");
+scanf ("%d", &n2);
+soma = n1 + n2;
+if(soma > 10){
+   printf ("A soma é: %d", soma);
 }
-
+else{
